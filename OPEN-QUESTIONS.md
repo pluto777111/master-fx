@@ -10,8 +10,10 @@ Where things stand, from the latest device tests (5–7 December 2026).
 - **CPU.** The host estimate is about 21,000–35,000 Blackfin instructions a block at the heaviest setting (stereo Drum or Pad), against a 30,000 aim. It hasn't been profiled on the device on its own. Running it alongside the Mix OTT insert gives occasional audio dropouts (about 8–11 in 20–30 s on a busy project).
 - **Fixed settings.** Crossover and Low Protect have no control slots left and stay at their defaults.
 
-## Mix and Track OTT (insert, not in this repository yet)
+## Mix and Track OTT
 
-- **Packaging.** The insert changes the SDK itself. On the author's device it's only built alongside METRIC (a separate machine), uses a 4 MiB module area instead of the SDK's 2 MiB, and still contains timing-probe and diagnostic code. It needs separating from those before it can be shared.
-- **CPU dropouts** when the Mix insert and OTT Send run together (see above).
-- **Mix EQ.** While the Mix OTT is fully on, the OP–XY's master EQ knobs drive the OTT's own band gains instead of the stock EQ. Within about 1 dB at normal settings; deep cuts and kills behave differently (a high kill becomes a gentle roll-off), so below 3/8 the stock EQ blends back in.
+- **This packaging hasn't run on a device yet.** The OTT code is what runs on the author's OP–XY, where it was built alongside another machine and had a timing probe in it. Here it's switched on by the `ott-insert` extension instead, with the probe removed. Its project-saving hooks also moved to the SDK's standard stand-ins for absent services. It builds (with OTT Send alone, with everything on, and alongside aut0tun3), and the SDK's full test suite gives the same results with and without the patch, but this exact build hasn't been played on hardware yet.
+- **CPU.** On a heavy project the Mix Press and OTT Send together add dropouts (about 29 in 30 s, against 11 with the send off and 5 with both off). Most of the remaining load is the project plus the send.
+- **Clipping comes from the send.** All output clipping in those tests came from OTT Send's return, which joins the mix after the Press's limiter.
+- **Mix EQ.** While the Press is on, the MIX page's EQ knobs drive the Press's band gains instead of the stock EQ. Within about 1 dB at normal settings; deep cuts and kills behave differently (a high kill becomes a gentle roll-off), so below 3/8 the stock EQ blends back in.
+- **No host tests for the insert yet.** Its DSP was checked with replays of recorded mixes during development, but those tests aren't in this repository.
