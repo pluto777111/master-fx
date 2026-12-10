@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "1.25",
+  "kind": "effect",
+  "description": "OTT as a send: three-band upward and downward compression for parallel processing. Dry keeps the source in the stock mixer; Wet sets the compressed return.",
+  "dryParameter": "dry"
+}

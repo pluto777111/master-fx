@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "ottsend",
+  "name": "OTT Send",
+  "press": "page",
+  "parameters": [
+    {"id":"depth","label":"Depth","default":1,"mapping":{"kind":"linear","minimum":0,"maximum":1},"display":"percent"},
+    {"id":"time","label":"Time","default":0.5,"mapping":{"kind":"linear","minimum":0,"maximum":1},"display":"percent"},
+    {"id":"wet","label":"Wet","default":0.5,"mapping":{"kind":"linear","minimum":0,"maximum":1},"display":"percent"},
+    {"id":"dry","label":"Dry","default":0,"mapping":{"kind":"linear","minimum":0,"maximum":1},"display":"percent"},
+    {"id":"upward","label":"Upward","default":0.5,"mapping":{"kind":"linear","minimum":0,"maximum":2},"display":"percent","control":0},
+    {"id":"downward","label":"Downward","default":0.5,"mapping":{"kind":"linear","minimum":0,"maximum":2},"display":"percent","control":1},
+    {"id":"low","label":"Low","default":0.5,"mapping":{"kind":"linear","minimum":-12,"maximum":12},"display":"percent","control":2},
+    {"id":"high","label":"High","default":0.5,"mapping":{"kind":"linear","minimum":-12,"maximum":12},"display":"percent","control":3}
+  ],
+  "shift": [
+    {"id":"character","label":"Charactr","default":0,"display":"enum","mapping":{"kind":"enum","labels":["Mix","Drum","Pad"]}},
+    {"id":"focus","label":"Focus","default":0,"display":"enum","mapping":{"kind":"enum","labels":["Stereo","Mid","Side","Mono"]}},
+    {"id":"match","label":"Match","default":0,"display":"enum","mapping":{"kind":"enum","labels":["Loud","Off"]}},
+    {"id":"drive","label":"Drive","default":0,"display":"enum","mapping":{"kind":"enum","labels":["0dB","+6dB","+12dB","+18dB"]}}
+  ],
+  "presets": {},
+  "resources": {
+    "bufferBytes": 2048,
+    "tailFrames": 8192
+  }
+}
