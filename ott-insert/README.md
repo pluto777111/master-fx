@@ -7,7 +7,7 @@ A settings extension with no code of its own: adding this folder to a build coll
 With the patches applied, from the SDK's root:
 
 ```bash
-clang++ -std=c++20 -O1 -Isdk/include -Isdk/platform/opxy-1.2.1 /path/to/ott-opxy/ott-insert/tests/insert.cpp -o insert && ./insert
+clang++ -std=c++20 -O1 -Isdk/include -Isdk/platform/opxy-1.2.1 /path/to/ott-opxy/tests/insert.cpp -o insert && ./insert
 ```
 
-It checks the controls, saving, Match and output cap, and ends with `ALL OK`.
+It checks the controls, saving, Match and output cap, and ends with `ALL OK`. `tests/screen.cpp` builds the same way; it checks that Master FX's moving screen never draws anything the OP–XY would refuse or that leaves the screen.

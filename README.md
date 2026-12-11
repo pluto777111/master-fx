@@ -42,9 +42,13 @@ On the MIX page's EQ, press **M2** for Master FX. Press M2 again for page 2, the
 - **Shift + click encoder 4:** on / bypass.
 - **Shift + click encoder 1:** Match (Auto / Off). Match Auto keeps the output as loud as the mix going in, so you hear the effect and not just the volume.
 
-**Page 2:** Mode, Output (−12 to +12 dB), Clean, Tape. **Hold Shift and turn encoder 1** to change the mode; it's locked otherwise. With Match Auto, modes are level-matched as you switch.
+**Page 2:** Mode, Output (−12 to +12 dB), Clean, Tape. **Hold Shift and turn encoder 1** to change the mode; it's locked otherwise. The OTT modes are level-matched to the dry mix, by how loud they sound, as you switch to them, even with Match off.
 
 **Side:** Focus (Stereo, Mid, Side, Mono). On the Press, with Focus on Mid or Side, also Side Level (or Side Gain), Tone and Bass Cut.
+
+**On every page,** the bottom corners show Match (left) and On / Bypass (right), above the encoders that switch them.
+
+**The screen moves with the music.** Behind page 1's text, each Press knob bends a grey layer in its own way: Squash closes like a sandwich press, Speed leaves a streak, Sizzle crackles, Loudness swells, Wide pulls everything outwards, Pump shatters, Low Protect thickens and Calm sags. Each hit bursts bits of the text into sparks, more of them the harder the effect works. On the other pages the text only pumps a little. It's still when the music stops or the effect is bypassed. The drawing only reads the OP–XY's own output level and adds no audio code.
 
 ### The Press (the default mode)
 

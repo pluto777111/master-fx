@@ -213,38 +213,107 @@ index d229c653..3fdba4b3 100644
        }
 diff --git a/sdk/platform/opxy-1.2.1/ott_filter.svg b/sdk/platform/opxy-1.2.1/ott_filter.svg
 new file mode 100644
-index 00000000..aba40f67
+index 00000000..1540dad5
 --- /dev/null
 +++ b/sdk/platform/opxy-1.2.1/ott_filter.svg
-@@ -0,0 +1,37 @@
+@@ -0,0 +1,106 @@
 +<svg xmlns="http://www.w3.org/2000/svg" width="480" height="222" viewBox="0 0 480 222">
 +  <path fill="#000000" d="M0 0H480V222H0Z"/>
++  <path id="fx_shadow1" transform="matrix(1 0 0 1 64 112.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow2" transform="matrix(1 0 0 1 181 112.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow3" transform="matrix(1 0 0 1 298 112.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow4" transform="matrix(1 0 0 1 415 112.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow5" transform="matrix(1 0 0 1 64 171.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow6" transform="matrix(1 0 0 1 181 171.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow7" transform="matrix(1 0 0 1 298 171.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_shadow8" transform="matrix(1 0 0 1 415 171.5)" fill="#2C2C2C" d="M-50 -1.5H50V1.5H-50Z"/>
++  <path id="fx_filling" transform="matrix(1 0 0 1 64 112.5)" fill="#2A2A2A" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_plate1" transform="matrix(1 0 0 1 64 112.5)" fill="#666666" d="M-47 -1.5H47V1.5H-47Z"/>
++  <path id="fx_plate2" transform="matrix(1 0 0 1 64 112.5)" fill="#666666" d="M-47 -1.5H47V1.5H-47Z"/>
++  <path id="fx_trail4" transform="matrix(1 0 0 1 181 112.5)" fill="#3C3C3C" d="M-2 -4H2V4H-2Z"/>
++  <path id="fx_trail3" transform="matrix(1 0 0 1 181 112.5)" fill="#4E4E4E" d="M-2 -5H2V5H-2Z"/>
++  <path id="fx_trail2" transform="matrix(1 0 0 1 181 112.5)" fill="#626262" d="M-2 -6H2V6H-2Z"/>
++  <path id="fx_trail1" transform="matrix(1 0 0 1 181 112.5)" fill="#777777" d="M-2 -6.5H2V6.5H-2Z"/>
++  <path id="fx_crackle" transform="matrix(1 0 0 1 298 112.5)" fill="#606060" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_crumb1" transform="matrix(1 0 0 1 298 112.5)" fill="#8A8A8A" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_crumb2" transform="matrix(1 0 0 1 298 112.5)" fill="#8A8A8A" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_crumb3" transform="matrix(1 0 0 1 298 112.5)" fill="#8A8A8A" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_crumb4" transform="matrix(1 0 0 1 298 112.5)" fill="#8A8A8A" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_swell" transform="matrix(1 0 0 1 415 112.5)" fill="#333333" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_swell_core" transform="matrix(1 0 0 1 415 112.5)" fill="#5A5A5A" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_bracket5" transform="matrix(1 0 0 1 64 171.5)" fill="#404040" d="M-1.5 -5H1.5V5H-1.5Z"/>
++  <path id="fx_bracket6" transform="matrix(1 0 0 1 64 171.5)" fill="#404040" d="M-1.5 -5H1.5V5H-1.5Z"/>
++  <path id="fx_bracket3" transform="matrix(1 0 0 1 64 171.5)" fill="#585858" d="M-1.5 -3.5H1.5V3.5H-1.5Z"/>
++  <path id="fx_bracket4" transform="matrix(1 0 0 1 64 171.5)" fill="#585858" d="M-1.5 -3.5H1.5V3.5H-1.5Z"/>
++  <path id="fx_bracket1" transform="matrix(1 0 0 1 64 171.5)" fill="#777777" d="M-1.5 -2H1.5V2H-1.5Z"/>
++  <path id="fx_bracket2" transform="matrix(1 0 0 1 64 171.5)" fill="#777777" d="M-1.5 -2H1.5V2H-1.5Z"/>
++  <path id="fx_glow" transform="matrix(1 0 0 1 181 171.5)" fill="#303030" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_pulse" transform="matrix(1 0 0 1 181 171.5)" fill="#6A6A6A" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_slab" transform="matrix(1 0 0 1 298 171.5)" fill="#333333" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_edge1" transform="matrix(1 0 0 1 298 171.5)" fill="#707070" d="M-50 -0.5H50V0.5H-50Z"/>
++  <path id="fx_edge2" transform="matrix(1 0 0 1 298 171.5)" fill="#707070" d="M-50 -0.5H50V0.5H-50Z"/>
++  <path id="fx_sag" transform="matrix(1 0 0 1 415 171.5)" fill="#333333" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_sag_core" transform="matrix(1 0 0 1 415 171.5)" fill="#626262" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_spark1" transform="matrix(0.5 0 0 0.5 64 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark2" transform="matrix(0.5 0 0 0.5 181 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark3" transform="matrix(0.5 0 0 0.5 298 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark4" transform="matrix(0.5 0 0 0.5 415 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark5" transform="matrix(0.5 0 0 0.5 64 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark6" transform="matrix(0.5 0 0 0.5 181 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark7" transform="matrix(0.5 0 0 0.5 298 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark8" transform="matrix(0.5 0 0 0.5 415 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark9" transform="matrix(0.5 0 0 0.5 64 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark10" transform="matrix(0.5 0 0 0.5 181 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark11" transform="matrix(0.5 0 0 0.5 298 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark12" transform="matrix(0.5 0 0 0.5 415 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark13" transform="matrix(0.5 0 0 0.5 64 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark14" transform="matrix(0.5 0 0 0.5 181 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark15" transform="matrix(0.5 0 0 0.5 298 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark16" transform="matrix(0.5 0 0 0.5 415 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark17" transform="matrix(0.5 0 0 0.5 64 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark18" transform="matrix(0.5 0 0 0.5 181 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark19" transform="matrix(0.5 0 0 0.5 298 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark20" transform="matrix(0.5 0 0 0.5 415 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark21" transform="matrix(0.5 0 0 0.5 64 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark22" transform="matrix(0.5 0 0 0.5 181 112.5)" fill="#A0A0A0" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark23" transform="matrix(0.5 0 0 0.5 298 112.5)" fill="#7C7C7C" d="M-1 -1H1V1H-1Z"/>
++  <path id="fx_spark24" transform="matrix(0.5 0 0 0.5 415 112.5)" fill="#606060" d="M-1 -1H1V1H-1Z"/>
 +  <path fill="#454545" d="M14 70H466V71H14Z M14 163H466V164H14Z"/>
 +  <path fill="#454545" d="M14 111H114V114H14Z M131 111H231V114H131Z M248 111H348V114H248Z M365 111H465V114H365Z M14 170H114V173H14Z M131 170H231V173H131Z M248 170H348V173H248Z M365 170H465V173H365Z"/>
-+  <path id="ott_popup" transform="matrix(1 0 0 1 500 0)" fill="#282828" d="M20 80H460Q470 80 470 90V168Q470 178 460 178H20Q10 178 10 168V90Q10 80 20 80Z"/>
-+  <path id="ott_notch1" transform="matrix(1 0 0 1 64 114)" fill="#939393" d="M-1 0L1 0L1 9L-1 9Z"/>
-+  <path id="ott_notch2" transform="matrix(1 0 0 1 181 114)" fill="#939393" d="M-1 0L1 0L1 9L-1 9Z"/>
-+  <path id="ott_notch3" transform="matrix(1 0 0 1 298 114)" fill="#939393" d="M-1 0L1 0L1 9L-1 9Z"/>
-+  <path id="ott_notch4" transform="matrix(1 0 0 1 415 114)" fill="#939393" d="M-1 0L1 0L1 9L-1 9Z"/>
++  <path id="fx_cover1" transform="matrix(2 0 0 2 120 126)" fill="#000000" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="fx_cover2" transform="matrix(2 0 0 2 360 126)" fill="#000000" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <text id="ghost_title" transform="matrix(1 0 0 1 14 30)" fill="#4C4C4C" font-family="UniversNextPro-Light" font-size="24px">-</text>
++  <text id="ghost1" transform="matrix(1 0 0 1 14 92)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost2" transform="matrix(1 0 0 1 131 92)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost3" transform="matrix(1 0 0 1 248 92)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost4" transform="matrix(1 0 0 1 365 92)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost5" transform="matrix(1 0 0 1 14 150)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost6" transform="matrix(1 0 0 1 131 150)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost7" transform="matrix(1 0 0 1 248 150)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="ghost8" transform="matrix(1 0 0 1 365 150)" fill="#3C3C3C" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <path id="ott_notch1" transform="matrix(1 0 0 1 64 114)" fill="#939393" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="ott_notch2" transform="matrix(1 0 0 1 181 114)" fill="#939393" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="ott_notch3" transform="matrix(1 0 0 1 298 114)" fill="#939393" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
++  <path id="ott_notch4" transform="matrix(1 0 0 1 415 114)" fill="#939393" d="M10.00 0.00L9.81 1.95L9.24 3.83L8.31 5.56L7.07 7.07L5.56 8.31L3.83 9.24L1.95 9.81L0.00 10.00L-1.95 9.81L-3.83 9.24L-5.56 8.31L-7.07 7.07L-8.31 5.56L-9.24 3.83L-9.81 1.95L-10.00 0.00L-9.81 -1.95L-9.24 -3.83L-8.31 -5.56L-7.07 -7.07L-5.56 -8.31L-3.83 -9.24L-1.95 -9.81L-0.00 -10.00L1.95 -9.81L3.83 -9.24L5.56 -8.31L7.07 -7.07L8.31 -5.56L9.24 -3.83L9.81 -1.95Z"/>
 +  <path id="ott_marker1" transform="matrix(1 0 0 1 17 132)" fill="#ECECEC" d="M-2 -7H2V7H-2Z"/>
 +  <path id="ott_marker2" transform="matrix(1 0 0 1 134 132)" fill="#ECECEC" d="M-2 -7H2V7H-2Z"/>
 +  <path id="ott_marker3" transform="matrix(1 0 0 1 251 132)" fill="#ECECEC" d="M-2 -7H2V7H-2Z"/>
 +  <path id="ott_marker4" transform="matrix(1 0 0 1 368 132)" fill="#ECECEC" d="M-2 -7H2V7H-2Z"/>
-+  <text id="ott_title" transform="matrix(1 0 0 1 14 30)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="24px">-</text>
++  <text id="ott_title" transform="matrix(1 0 0 1 14 30)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="24px">-</text>
 +  <text id="ott_status" transform="matrix(1 0 0 1 14 59)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="16px">-</text>
 +  <text id="ott_help" transform="matrix(1 0 0 1 14 190)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="16px">-</text>
-+  <text id="primary1" transform="matrix(1 0 0 1 14 92)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="primary2" transform="matrix(1 0 0 1 131 92)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="primary3" transform="matrix(1 0 0 1 248 92)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="primary4" transform="matrix(1 0 0 1 365 92)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="primary1" transform="matrix(1 0 0 1 14 92)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="primary2" transform="matrix(1 0 0 1 131 92)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="primary3" transform="matrix(1 0 0 1 248 92)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="primary4" transform="matrix(1 0 0 1 365 92)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="primary_dim1" transform="matrix(1 0 0 1 14 92)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="primary_dim2" transform="matrix(1 0 0 1 131 92)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="primary_dim3" transform="matrix(1 0 0 1 248 92)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="primary_dim4" transform="matrix(1 0 0 1 365 92)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="secondary1" transform="matrix(1 0 0 1 14 150)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="secondary2" transform="matrix(1 0 0 1 131 150)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="secondary3" transform="matrix(1 0 0 1 248 150)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
-+  <text id="secondary4" transform="matrix(1 0 0 1 365 150)" fill="#ECECEC" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="secondary1" transform="matrix(1 0 0 1 14 150)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="secondary2" transform="matrix(1 0 0 1 131 150)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="secondary3" transform="matrix(1 0 0 1 248 150)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
++  <text id="secondary4" transform="matrix(1 0 0 1 365 150)" fill="#C8C8C8" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="secondary_dim1" transform="matrix(1 0 0 1 14 150)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="secondary_dim2" transform="matrix(1 0 0 1 131 150)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
 +  <text id="secondary_dim3" transform="matrix(1 0 0 1 248 150)" fill="#939393" font-family="UniversNextPro-Light" font-size="14px">-</text>
@@ -256,10 +325,10 @@ index 00000000..aba40f67
 +</svg>
 diff --git a/sdk/platform/opxy-1.2.1/ott_filter/device_controls.hpp b/sdk/platform/opxy-1.2.1/ott_filter/device_controls.hpp
 new file mode 100644
-index 00000000..b979d5ad
+index 00000000..fe12725f
 --- /dev/null
 +++ b/sdk/platform/opxy-1.2.1/ott_filter/device_controls.hpp
-@@ -0,0 +1,325 @@
+@@ -0,0 +1,327 @@
 +#pragma once
 +
 +#include "track_insert.hpp"
@@ -307,6 +376,7 @@ index 00000000..b979d5ad
 +    const char* mode;
 +    const char* help;
 +    bool match;
++    bool press;   // the Press is the Mix insert's mode
 +};
 +
 +// Owned by the controller role. A platform adapter supplies the current track
@@ -425,6 +495,7 @@ index 00000000..b979d5ad
 +        panel.help = is_mix() ? "" : nullptr;
 +        panel.mode = is_mix() ? mode_name(settings.controls.character) : nullptr;
 +        panel.match = settings.controls.auto_match != 0;
++        panel.press = mix_press();
 +        panel.enabled_count = count(project_);
 +        panel.list = 4;
 +        panel.list_at = 0;
@@ -661,10 +732,10 @@ index 00000000..d765147f
 +}}
 diff --git a/sdk/platform/opxy-1.2.1/ott_filter/firmware_runtime.hpp b/sdk/platform/opxy-1.2.1/ott_filter/firmware_runtime.hpp
 new file mode 100644
-index 00000000..922102da
+index 00000000..a47f2b3e
 --- /dev/null
 +++ b/sdk/platform/opxy-1.2.1/ott_filter/firmware_runtime.hpp
-@@ -0,0 +1,479 @@
+@@ -0,0 +1,494 @@
 +#pragma once
 +#include "device_controls.hpp"
 +#include "tone.hpp"
@@ -889,8 +960,8 @@ index 00000000..922102da
 +        mix_limiter_.set_gain(Processor::output_db(mix_.controls.trim) + match_db_);
 +        run_mix(left, right, eq_object, eq);
 +        if (matching) {
-+            if (mix_wet_ == wet_ceiling) update_match(dry_energy_, block_energy(left, right));
-+        } else if (!mix_.controls.auto_match && match_db_) {
++            if (mix_wet_ == wet_ceiling) update_match(dry_energy_, wet_ear_.measure(left, right, 1));
++        } else if (!mix_.controls.auto_match && match_db_ && mix_.controls.character == Mix) {
 +            constexpr i32 glide = 1 << 10;  // 1/64 dB a block
 +            match_db_ += match_db_ > glide ? -glide : match_db_ < -glide ? glide : -match_db_;
 +        }
@@ -899,7 +970,7 @@ index 00000000..922102da
 +private:
 +    static constexpr i32 wet_ceiling = 256;
 +    static constexpr u32 settle_blocks = 128, settle_skip = 8;  // 186 ms, after 12 ms
-+    static constexpr i32 match_min = -30 * (1 << 16), match_max = 12 * (1 << 16);
++    static constexpr i32 match_min = -48 * (1 << 16), match_max = 12 * (1 << 16);
 +
 +    void take_mix_settings() {
 +        if (mix_changed_) {
@@ -916,7 +987,7 @@ index 00000000..922102da
 +                settle_dry_ = settle_wet_ = 0;
 +                // The OTT modes can be far louder than the mix; starting low
 +                // keeps the limiter out of the measurement.
-+                match_db_ = pending_.mix.controls.character == Mix ? 0 : -24 * (1 << 16);
++                match_db_ = pending_.mix.controls.character == Mix ? 0 : -36 * (1 << 16);
 +            }
 +            mix_ = pending_.mix;
 +            neutral_ = press_neutral(mix_.controls);
@@ -946,36 +1017,50 @@ index 00000000..922102da
 +               !c.wide && !c.clean && !c.calm && !c.tape && output > -(1 << 13) && output < (1 << 13);
 +    }
 +
-+    // Every fourth frame of both channels, 6 bits down.
-+    static i64 block_energy(const i32* left, const i32* right) {
-+        i64 energy = 0;
-+        for (u32 i = 0; i < opxy::block_frames; i += 4) {
-+            const i32 l = left[i] >> 6, r = right[i] >> 6;
-+            energy += q31::wide(l, l) + q31::wide(r, r);
++    // How loud a block sounds: the energy of its middle (L+R)/2 through two
++    // one-pole high passes (400 and 108 Hz), between K- and A-weighting.
++    // Plain energy is mostly bass, which the OTT modes turn down while they
++    // lift what the ear notices, so matching it left them far louder.
++    struct Ear {
++        i32 first = 0, second = 0;
++        i64 measure(const i32* left, const i32* right, u32 stride) {
++            constexpr i32 k_400 = 118963741;   // 1 - exp(-2 pi 400 / 44100), Q31
++            constexpr i32 k_108 = 32700851;    // 1 - exp(-2 pi 107.7 / 44100), Q31
++            i64 energy = 0;
++            i32 a = first, b = second;
++            for (u32 i = 0; i < opxy::block_frames; ++i, left += stride, right += stride) {
++                const i32 x = (*left >> 1) + (*right >> 1);
++                a += q31::multiply_rounded(k_400, x - a);
++                const i32 y = x - a;
++                b += q31::multiply_rounded(k_108, y - b);
++                const i32 z = (y - b) >> 6;
++                energy += q31::wide(z, z);
++            }
++            first = a;
++            second = b;
++            return energy;
 +        }
-+        return energy;
-+    }
++    };
 +
-+    // After a mode change, with Match on: the mix stays dry (which is the level
-+    // Match aims for) while the new mode runs unheard for about 0.2 s of
-+    // sound. Match then starts from what that measured, so the modes fade in
-+    // already level with each other. True until it is done.
++    // After a mode change the mix stays dry while the new mode runs unheard
++    // for about 0.2 s of sound. Its level is then set from what that measured,
++    // so the modes fade in as loud as the dry mix. With Match off the OTT modes
++    // keep that setting (their own gain is up to 40 dB); the Press has none.
++    // True until it is done.
 +    bool settle() {
 +        if (!settle_) return false;
-+        if (!mix_.controls.auto_match) {
++        if (!mix_.controls.auto_match && mix_.controls.character == Mix) {
 +            settle_ = 0;
 +            match_db_ = 0;
 +            return false;
 +        }
 +        constexpr i64 quiet = 36000;
++        const i64 wet = wet_ear_.measure(mix_buffer_, mix_buffer_ + 1, 2);
 +        if (dry_energy_ < quiet) return true;
 +        --settle_;
 +        if (settle_ >= settle_blocks) return true;
 +        settle_dry_ += dry_energy_;
-+        for (u32 i = 0; i < 2 * opxy::block_frames; i += 8) {
-+            const i32 l = mix_buffer_[i] >> 6, r = mix_buffer_[i + 1] >> 6;
-+            settle_wet_ += q31::wide(l, l) + q31::wide(r, r);
-+        }
++        settle_wet_ += wet;
 +        if (settle_ || !settle_wet_) return true;
 +        match_db_ = Processor::energy_db(settle_dry_) - Processor::energy_db(settle_wet_) + mix_limiter_.gain_db();
 +        match_db_ = match_db_ > match_max ? match_max : match_db_ < match_min ? match_min : match_db_;
@@ -989,10 +1074,10 @@ index 00000000..922102da
 +    // Every 16 blocks (23 ms): 3 s energy averages of the input and of the
 +    // output with the gain in effect taken back out, so Output still sets the
 +    // level. The correction moves toward their difference at up to 2.7 dB a
-+    // second, -30..+12 dB (for 2 s after a mode change, faster). Quiet input holds it, and it never rises while the
++    // second, -48..+12 dB (for 2 s after a mode change, faster). Quiet input holds it, and it never rises while the
 +    // limiter is pulling down.
 +    void update_match(i64 dry, i64 wet) {
-+        constexpr i64 quiet = 360000;  // about -110 dBFS
++        constexpr i64 quiet = 36000;
 +        if (dry < quiet) return;
 +        match_dry_ += dry;
 +        match_wet_ += wet;
@@ -1001,7 +1086,7 @@ index 00000000..922102da
 +        if (eq_blend_ < eq_unity) match_dry_ = (match_dry_ >> 8) * (mix_processor_.eq_energy() >> 8) >> 3;
 +        constexpr i32 db_unit = 1 << 16;
 +        const i32 undo = Processor::linear(-mix_limiter_.gain_db());  // Q19
-+        const i64 plain = ((match_wet_ * undo) >> 19) * undo >> 19;
++        const i64 plain = ((match_wet_ * (undo >> 8)) >> 11) * (undo >> 8) >> 11;
 +        if (!match_dry_average_ || !match_wet_average_) {
 +            match_dry_average_ = match_dry_;
 +            match_wet_average_ = plain;
@@ -1055,7 +1140,7 @@ index 00000000..922102da
 +                right[i] = static_cast<i32>(eq_dry_[2*i+1] + ((static_cast<i64>(right[i]) - eq_dry_[2*i+1]) * w >> 16));
 +            }
 +        }
-+        if (matching_ || settle_) dry_energy_ = block_energy(left, right);
++        if (matching_ || settle_) dry_energy_ = dry_ear_.measure(left, right, 1);
 +        if (press) {
 +            i32 db[3];
 +            for (u32 band = 0; band < 3; ++band)
@@ -1129,6 +1214,7 @@ index 00000000..922102da
 +    i64 match_dry_ = 0, match_wet_ = 0;
 +    i64 match_dry_average_ = 0, match_wet_average_ = 0;
 +    i32 match_db_ = 0;
++    Ear dry_ear_, wet_ear_;
 +    u32 match_blocks_ = 0, match_quick_ = 0, settle_ = 0;
 +    i64 settle_dry_ = 0, settle_wet_ = 0;
 +    bool switching_ = false;
@@ -1146,10 +1232,10 @@ index 00000000..922102da
 +}
 diff --git a/sdk/platform/opxy-1.2.1/ott_filter/ott.hpp b/sdk/platform/opxy-1.2.1/ott_filter/ott.hpp
 new file mode 100644
-index 00000000..9da9a6e8
+index 00000000..8ea80232
 --- /dev/null
 +++ b/sdk/platform/opxy-1.2.1/ott_filter/ott.hpp
-@@ -0,0 +1,1450 @@
+@@ -0,0 +1,1451 @@
 +#pragma once
 +
 +#include <opxy/audio.hpp>
@@ -1369,10 +1455,10 @@ index 00000000..9da9a6e8
 +    class MixLimiter {
 +    public:
 +        // The output gain after everything (Output plus Match), dB in Q16,
-+        // -30..+12. It is held at a quarter in Q31 and the output shift
++        // -48..+12. It is held at a quarter in Q31 and the output shift
 +        // carries the other two bits, so it can boost up to +12 dB.
 +        void set_gain(i32 db) {
-+            db = max(-30 * db_unit, min(12 * db_unit, db));
++            db = max(-48 * db_unit, min(12 * db_unit, db));
 +            if (db == gain_db_) return;
 +            gain_db_ = db;
 +            output_trim_ = q31::saturate(static_cast<i64>(gain_linear(db)) << 10);
@@ -1439,7 +1525,8 @@ index 00000000..9da9a6e8
 +    i32 eq_energy() const {
 +        i64 plain = 0, shaped = 0;
 +        for (u32 band = 0; band < 3; ++band) {
-+            const i64 energy = press_env_[band] >> 16;
++            // The low band counts about as little as Match hears it.
++            const i64 energy = press_env_[band] >> (band ? 16 : 20);
 +            plain += energy;
 +            shaped += energy * gain_linear(2 * eq_db_[band]);
 +        }
@@ -2600,6 +2687,469 @@ index 00000000..9da9a6e8
 +};
 +
 +}
+diff --git a/sdk/platform/opxy-1.2.1/ott_filter/screen_fx.hpp b/sdk/platform/opxy-1.2.1/ott_filter/screen_fx.hpp
+new file mode 100644
+index 00000000..38f3f4c9
+--- /dev/null
++++ b/sdk/platform/opxy-1.2.1/ott_filter/screen_fx.hpp
+@@ -0,0 +1,457 @@
++#pragma once
++
++#include "device_controls.hpp"
++#include "opxy/draw.hpp"
++
++// Master FX's grey layer: shapes behind the crisp text, bars and markers that
++// each knob bends in its own way, moved by the device's output level. It only
++// draws; nothing here runs on, or asks anything of, the audio side.
++//
++// Every shape stays on the screen. One that has nothing to show is an empty
++// outline, or rests exactly behind its bar.
++namespace ott { namespace screen_fx {
++using opxy::i32;
++using opxy::u32;
++using opxy::draw::Point;
++
++// The artwork's slots (ott_insert.cpp's ids): outlines, then nodes, then texts.
++constexpr u32 notches = 4, outlines = 15, points = 32;
++enum Outline : u32 { filling = 4, crackle, swell, swell_core, glow, pulse, slab, sag, sag_core, cover };
++constexpr u32 markers = 15, plates = 19, trail = 21, crumbs = 25, brackets = 29, edges = 35, shadows = 37, sparks = 45;
++constexpr u32 spark_count = 24, node_total = sparks + spark_count;
++constexpr u32 ghost_texts = 23, text_total = 32, primary_text = 3, secondary_text = 11;   // the title's, then each label's, top row first
++constexpr i32 px = 1024, bar = 112 * px + 512, low_bar = 171 * px + 512;
++
++constexpr i32 mul(i32 a, i32 b) { return a * b >> 10; }
++constexpr i32 column(u32 i) { return (14 + 117 * static_cast<i32>(i)) * px; }
++constexpr i32 amount(i32 q31) { return q31 < 0 ? 0 : q31 >> 21; }   // 0..1023
++
++// a / b as Q10, for 0 <= a <= b < 2^30.
++inline i32 ratio(i32 a, i32 b) {
++    if (b <= 0) return 0;
++    i32 out = 0;
++    for (u32 i = 0; i < 10; ++i) {
++        a <<= 1;
++        out <<= 1;
++        if (a >= b) {
++            a -= b;
++            out |= 1;
++        }
++    }
++    return out;
++}
++
++// How loud the output is next to its own recent peak, and its hits: each rise
++// next to the biggest recent one, so a squashed mix still shows its beat. The
++// level word's scale is stock's, so only ratios are used.
++struct Follower {
++    i32 peak = 0, trough = 0, span = 0, level = 0, kick = 0;
++    // x after ms milliseconds of falling away over tau of them.
++    static i32 fall(i32 x, i32 ms, i32 tau) {
++        x -= x * ms / tau + 1;
++        return x < 0 ? 0 : x;
++    }
++    // True on a new hit.
++    bool update(i32 left, i32 right, i32 ms) {
++        constexpr i32 quietest = 1 << 12;
++        const i32 a = (left < 0 ? ~left : left) >> 1, b = (right < 0 ? ~right : right) >> 1;
++        const i32 loud = a > b ? a : b;
++        peak -= (peak >> 10) * ms / 15;
++        if (peak < loud) peak = loud;
++        if (peak < quietest) peak = quietest;
++        const i32 now = ratio(loud, peak);
++        trough = now > trough ? now - fall(now - trough, ms, 80) : now;
++        const i32 before = now - trough;
++        span = fall(span, ms, 4000);
++        if (span < before) span = before;
++        if (span < 60) span = 60;
++        const i32 hit = ratio(before, span);
++        kick = fall(kick, ms, 110);
++        const bool fresh = hit > 256 && hit > kick + 200;
++        if (hit > 256 && hit > kick) kick = hit;
++        level = fall(level, ms, 300);
++        if (level < now) level = now;
++        return fresh;
++    }
++    bool moving() const { return level > 24; }
++};
++
++// What the page shows: each knob's amount, 0..1023, and how hard the effect
++// works (drive), which sets how much a hit breaks up.
++struct Knobs { bool shown; i32 drive, speed_at, squash, speed, sizzle, loud, wide, pump, low, calm; };
++
++inline Knobs knobs(const Panel& panel) {
++    Knobs k{};
++    if (panel.track_number) return k;
++    k.shown = !panel.options;
++    if (!panel.enabled) return k;   // everything at rest, as at zero
++    const i32 squash = amount(panel.primary[0].value), speed = amount(panel.primary[1].value);
++    const i32 sizzle = panel.press ? amount(panel.primary[2].value) : 0, loud = panel.press ? amount(panel.primary[3].value) : 0;
++    const i32 pump = panel.press ? amount(panel.secondary[1].value) : 0;
++    const i32 one = squash > loud ? squash : loud, two = sizzle > pump ? sizzle : pump;
++    k.drive = one > two ? one : two;
++    k.loud = loud;
++    k.calm = amount(panel.secondary[3].value);
++    if (panel.options) return k;
++    k.squash = squash;
++    k.speed = speed;
++    k.speed_at = ((panel.primary[1].value >> 16) * 95) >> 15;   // the marker's own place
++    k.wide = amount(panel.secondary[0].value);
++    if (!panel.press) return k;   // the OTT modes' Low and High have no shape
++    k.sizzle = sizzle;
++    k.pump = pump;
++    k.low = amount(panel.secondary[2].value);
++    return k;
++}
++
++class Layer {
++public:
++    // Redraws the grey layer into the frame, at most every 40 ms but
++    // at once on a hit. The pages after
++    // the first have only the text's glow, and the tracks nothing.
++    template <class Frame>
++    void draw(Frame& frame, const Panel& panel, bool flash, unsigned long long now, i32 left, i32 right) {
++        hide_front(frame, panel.options);
++        const u32 page = panel.track_number ? 0 : panel.options ? 2 : 1;
++        const auto passed = [&](unsigned long long from) {
++            const unsigned long long since = now - from;
++            return since > 100000 ? 100 : static_cast<i32>(since) / 1000;
++        };
++        const bool hit = follow_.update(left, right, passed(heard_));
++        heard_ = now;
++        const i32 ms = passed(last_);
++        if (hit) hit_seed_ = hit_seed_ * 1664525u + 1013904223u;
++        if (page == page_ && flash == flash_ && !hit && ms < 40) {
++            wear(frame);
++            return;
++        }
++        last_ = now;
++        page_ = page;
++        flash_ = flash;
++        const Knobs k = knobs(panel);
++        const i32 level = follow_.level, kick = follow_.kick, sizzle = mul(k.sizzle, 1024 - mul(614, k.calm));
++        if (follow_.moving()) {
++            drift_ = (drift_ + 115 * ms / 1000) % 36000;   // 0.2 radians a second, in tenths of a degree
++            seed_ = seed_ * 1664525u + 1013904223u;
++        }
++        random_ = seed_;
++
++        squash(frame, k, kick);
++        speed(frame, k, kick);
++        crackles(frame, sizzle, kick);
++        loudness(frame, k, level);
++        wide(frame, k, level);
++        pump(frame, k.pump, kick);
++        const i32 deep = k.low ? (3 * px + k.low * 11) / 2 : 0;
++        begin();
++        if (k.low) box(50 * px, deep);
++        end(frame, slab, 2, low_bar);
++        for (u32 i = 0; i < 2; ++i)
++            put(frame, edges + i, column(2) + 50 * px, low_bar + (k.low ? (i ? deep - 512 : 512 - deep) : 0));
++        calm(frame, k.shown ? k.calm : 0, kick);
++        ghosts(frame, page, flash, k, level, kick);
++        burst(frame, page == 1 && !flash ? k.drive : 0, hit, ms);
++        wear_out(frame, page, flash ? 0 : mul(k.drive, kick));
++        wear(frame);
++    }
++
++private:
++    i32 chance() {   // 0..1023
++        random_ = random_ * 1664525u + 1013904223u;
++        return static_cast<i32>(random_ >> 22);
++    }
++    void begin() { shape_ = {}; count_ = 0; }
++    void add(i32 x, i32 y) {
++        if (count_ < points) shape_.at[count_++] = {x, y};
++    }
++    void box(i32 x, i32 y) { add(-x, -y); add(x, -y); add(x, y); add(-x, y); }
++    // Ends an outline about the middle of a column's bar. What it did not use
++    // repeats its last point; one with no points has no area.
++    template <class Frame> void end(Frame& frame, u32 outline, u32 at, i32 y) {
++        for (u32 i = count_; i < points; ++i) shape_.at[i] = count_ ? shape_.at[count_ - 1] : Point{0, 0};
++        auto& path = frame.paths[outline];
++        bool same = path.key != 0;
++        for (u32 i = 0; i < points; ++i) {
++            same = same && path.points[i].x == shape_.at[i].x && path.points[i].y == shape_.at[i].y;
++            path.points[i] = shape_.at[i];
++        }
++        if (!same && !++path.key) path.key = 1;
++        put(frame, outline, column(at) + 50 * px, y);
++    }
++    template <class Frame> static void put(Frame& frame, u32 node, i32 x, i32 y, i32 scale = 1024) {
++        opxy::draw::place(frame, node, x, y, scale, 0, opxy::draw::keep);
++    }
++
++    // Two plates, open at zero, close on the bar, and the filling bulges out at the sides.
++    template <class Frame> void squash(Frame& frame, const Knobs& k, i32 kick) {
++        const i32 v = k.squash;
++        const i32 gap = 15 * px - v * 10 - mul(kick, v * 2);
++        begin();
++        if (k.shown) {
++            const i32 bulge = mul(v * 7, 1024 + mul(kick, 614));
++            for (u32 i = 0; i < points; ++i) {
++                const bool right = i < points / 2;
++                const i32 n = static_cast<i32>(right ? i : points - 1 - i), side = 50 * px + mul(bulge, opxy::draw::sine(n * 120));
++                add(right ? side : -side, -gap + gap * 2 / 15 * n);
++            }
++        }
++        end(frame, filling, 0, bar);
++        for (u32 i = 0; i < 2; ++i) put(frame, plates + i, column(0) + 50 * px, k.shown ? bar + (i ? gap : -gap) : bar);
++    }
++
++    // The marker's motion streak: the faster, the longer, and a hit stretches
++    // it. With no speed it is exactly behind the marker.
++    template <class Frame> void speed(Frame& frame, const Knobs& k, i32 kick) {
++        const i32 gap = mul(k.speed * 9, 717 + mul(kick, 307));
++        for (i32 i = 0; i < 4; ++i) {
++            const i32 x = k.speed ? 3 * px + k.speed_at * px - (i + 1) * gap : 50 * px;
++            put(frame, trail + static_cast<u32>(i), column(1) + x, bar, k.speed ? 1024 : 200);
++        }
++    }
++
++    // On a hit the bar shatters into blocks, with a glow around them, and
++    // closes up again at once.
++    template <class Frame> void pump(Frame& frame, i32 v, i32 kick) {
++        for (u32 core = 0; core < 2; ++core) {
++            u32 random = hit_seed_;
++            i32 tall[16];
++            for (u32 i = 0; i < 16; ++i) {
++                random = random * 1664525u + 1013904223u;
++                tall[i] = 1536 + v * 3 / 2 + mul(mul(v, kick), static_cast<i32>(random >> 22) * 8) + (core ? 0 : mul(v, kick) * 3);
++            }
++            begin();
++            if (v) {
++                const i32 half = 50 * px + (core ? 0 : mul(v, kick) * 3);
++                for (i32 i = 0; i < 8; ++i) {
++                    add(-half + half * 2 / 8 * i, -tall[i]);
++                    add(-half + half * 2 / 8 * (i + 1), -tall[i]);
++                }
++                for (i32 i = 7; i >= 0; --i) {
++                    add(-half + half * 2 / 8 * (i + 1), tall[8 + i]);
++                    add(-half + half * 2 / 8 * i, tall[8 + i]);
++                }
++            }
++            end(frame, core ? pulse : glow, 1, low_bar);
++        }
++    }
++
++    // The bar's top edge crackles and spits crumbs.
++    template <class Frame> void crackles(Frame& frame, i32 v, i32 kick) {
++        begin();
++        if (v) {
++            const i32 tall = mul(v * 15, 358 + mul(kick, 666));
++            add(-50 * px, 1536);
++            for (i32 i = 0; i < 30; ++i)
++                add(-50 * px + i * 100 * px / 29, -1536 - mul(i & 1 ? chance() : chance() * 358 >> 10, tall));
++            add(50 * px, 1536);
++        }
++        end(frame, crackle, 2, bar);
++        for (u32 i = 0; i < 4; ++i) {
++            const i32 x = chance() * 96, up = chance(), odds = chance();
++            const bool out = v > static_cast<i32>(i) * 200 + 40 && odds < 307 + mul(kick, 614);
++            put(frame, crumbs + i, column(2) + (out ? 2 * px + x : 50 * px), out ? bar - 6 * px - mul(up, v * 13) : bar, out ? 1024 : 512);
++        }
++    }
++
++    // Rounded lumps along a bar, 0..1.15 in Q10; `at` runs 0..15.
++    static i32 lump(i32 at, i32 phase) {
++        const i32 a = opxy::draw::sine(5386 * at / 15 + phase), b = opxy::draw::sine(8995 * at / 15 + phase * 17 / 10 + 573);
++        const i32 c = a > 0 ? mul(mul(a, a), a) : 0, d = b > 0 ? mul(mul(b, b), mul(b, b)) : 0;
++        return mul(c, 666) + (d >> 1);
++    }
++    template <class Frame, class Height> void both_sides(Frame& frame, u32 outline, bool shown, Height height) {
++        i32 tall[16];
++        begin();
++        if (shown) {
++            for (i32 i = 0; i < 16; ++i) tall[i] = height(i);
++            for (i32 i = 0; i < 16; ++i) add(-50 * px + i * 100 * px / 15, -tall[i]);
++            for (i32 i = 15; i >= 0; --i) add(-50 * px + i * 100 * px / 15, tall[i]);
++        }
++        end(frame, outline, 3, bar);
++    }
++    // The bar swells both ways, ragged in the last quarter.
++    template <class Frame> void loudness(Frame& frame, const Knobs& k, i32 level) {
++        const i32 grown = mul(mul(k.loud, 307 + mul(k.loud, 717)), mul(1024 - (k.low >> 2), 666 + (level >> 1)));
++        const i32 torn = k.loud > 768 ? mul((k.loud - 768) * 18, level) : 0;
++        both_sides(frame, swell, k.shown && k.loud, [&](i32 i) {
++            const i32 y = 1536 + grown * 4 + mul(grown * 13, lump(i, drift_ + 286)) + mul(chance(), torn);
++            return y > 20 * px ? 20 * px : y;
++        });
++        both_sides(frame, swell_core, k.shown && k.loud, [&](i32 i) {
++            const i32 y = 1536 + grown * 3 / 2 + mul(grown * 9, lump(i, drift_ + 630));
++            return y > 17 * px ? 17 * px : y;
++        });
++    }
++
++    // Brackets, together in the middle of the bar at zero, spread out along it, and every bar's shadow with them.
++    template <class Frame> void wide(Frame& frame, const Knobs& k, i32 level) {
++        const i32 v = k.wide;
++        const i32 reach = 6 * px + mul(v * 42, 963 + mul(level, 61));
++        for (u32 i = 0; i < 3; ++i) {
++            const i32 out = mul(reach, 1024 - 225 * static_cast<i32>(i)), middle = column(0) + 50 * px;
++            put(frame, brackets + i * 2, middle - (k.shown ? out : 0), low_bar, k.shown ? 1024 : 200);
++            put(frame, brackets + i * 2 + 1, middle + (k.shown ? out : 0), low_bar, k.shown ? 1024 : 200);
++        }
++        for (u32 i = 0; i < 8; ++i) {
++            const i32 middle = column(i & 3) + 50 * px;
++            put(frame, shadows + i, middle + spread(middle, v, 16), i < 4 ? bar : low_bar);
++        }
++    }
++    // How far something at x is pulled from the screen's middle, up to `most` pixels.
++    static i32 spread(i32 x, i32 v, i32 most) { return mul((x - 240 * px) / 240 * most, v); }
++
++    // The bar sags, most at its top end, pushed down on each hit.
++    template <class Frame> void calm(Frame& frame, i32 v, i32 kick) {
++        const i32 deep = mul(v, 461 + mul(kick, 563));
++        for (u32 core = 0; core < 2; ++core) {
++            begin();
++            if (v) {
++                add(-50 * px, 0);
++                add(50 * px, 0);
++                for (i32 i = 29; i >= 0; --i) {
++                    const i32 u = i * 1024 / 29, square = mul(u, u);
++                    add(-50 * px + i * 100 * px / 29,
++                        1536 + (core ? mul(deep, 819 + mul(mul(square, u), 7680)) : mul(deep, 1536 + mul(square, 11264))));
++                }
++            }
++            end(frame, core ? sag_core : sag, 3, low_bar);
++        }
++    }
++
++    // The options pages cover the first page's bars and lines, which the
++    // artwork draws once and for all, in black.
++    template <class Frame> void hide_front(Frame& frame, bool hidden) {
++        for (u32 i = 0; i < 2; ++i) {
++            begin();
++            if (hidden) box(60 * px, 31 * px);
++            end(frame, cover + i, 0, 0);
++            put(frame, cover + i, (i ? 360 : 120) * px, 126 * px, 2048);
++        }
++    }
++
++    // About how wide a line of text is, at 14 pixels or the title's 24.
++    static i32 width(const char* text, bool title) {
++        i32 ems = 0;   // hundredths
++        for (; *text; ++text) {
++            const char c = *text;
++            ems += c == 'i' || c == 'l' || c == 't' || c == 'f' || c == 'r' || c == ' ' || c == '-' || c == '+' ? 28 :
++                c == 'm' || c == 'w' || c == 'M' || c == 'W' ? 82 : c >= 'A' && c <= 'Z' ? 64 : 53;
++        }
++        return ems * (title ? 246 : 143);   // an em in pixels, Q10, over 100
++    }
++    template <class Frame> static u32 line_of(const Frame& frame, u32 i) {
++        const u32 at = !i ? 0 : i <= 4 ? primary_text + i - 1 : secondary_text + i - 5;
++        return i && !frame.texts[at].chars[0] ? at + 4 : at;
++    }
++
++    // The text's ghosts. On the first page Wide pulls them outwards, Loudness
++    // fuzzes them, and those a burst breaks jump sideways with letters
++    // missing. On the others they only swell a little on each hit.
++    template <class Frame>
++    void ghosts(Frame& frame, u32 page, bool flash, const Knobs& k, i32 level, i32 kick) {
++        const i32 grown = page == 2 ? mul(kick, k.drive) * 51 >> 10 : 0;   // up to 5%
++        const i32 fuzz = page == 1 && follow_.moving() ? mul(mul(mul(k.loud, k.loud), 410 + mul(level, 614)), mul(3 * px, 1024 - (k.calm >> 1))) : 0;
++        const i32 broken = page == 1 ? mul(kick, k.drive) : 0;
++        for (u32 i = 0; i < 9; ++i) {
++            const bool title = !i, breaks = broken > 100 && (i == burst_[0] || i == burst_[1] || i == burst_[2]);
++            const auto& line = frame.texts[line_of(frame, i)];
++            auto& ghost = frame.texts[ghost_texts + i];
++            u32 n = 0;
++            for (; line.chars[n] && n + 1 < opxy::draw::text_capacity; ++n)
++                ghost.chars[n] = breaks && chance() < broken >> 1 ? ' ' : line.chars[n];
++            const i32 half = width(line.chars, title) / 2;
++            i32 x = (page == 1 ? spread(line.x + half, k.wide, 11) : 0) - mul(half, grown) + mul(chance() - 512, fuzz * 2);
++            const i32 y = mul(title ? 8 * px : 5 * px, grown) + mul(chance() - 512, fuzz);
++            if (breaks) x += ((chance() & 1) ? 2 : -2) * px + ((chance() - 512) >> 8) * 2 * px;
++            const bool off = !page || (title && flash) || (x > -512 && x < 512 && y > -512 && y < 512 && grown < 8 && !breaks);
++            ghost.chars[off ? 0 : n] = 0;
++            ghost.x = line.x + (off ? 0 : x);
++            if (ghost.x < 2 * px) ghost.x = 2 * px;
++            ghost.y = line.y + (off ? 0 : y);
++            ghost.scale = off ? 1024 : mul(line.scale, 1024 + grown);
++        }
++    }
++
++    // Each hit bursts three of the page's lines of text into sparks, like
++    // fireworks: they fly apart on a coarse two-pixel grid, slow, shrink and
++    // are gone in about half a second. The harder the effect works, the more
++    // sparks and the further they fly. A spent one rests behind a bar.
++    template <class Frame> void burst(Frame& frame, i32 drive, bool hit, i32 ms) {
++        if (!drive) for (auto& spark : sparks_) spark.life = 0;
++        if (hit && drive > 30) {
++            const i32 each = 4 + (drive * 4 + 512) / 1024;   // 4..8
++            for (u32 b = 0; b < 3; ++b) {
++                burst_[b] = b ? static_cast<u32>(chance() * 8 >> 10) + 1 : static_cast<u32>(chance() * 9 >> 10);
++                const auto& line = frame.texts[line_of(frame, burst_[b])];
++                const i32 x = line.x + mul(width(line.chars, !burst_[b]), 154 + chance() * 7 / 10);
++                const i32 y = line.y - (burst_[b] ? 5 : 8) * px, turn = chance();
++                for (i32 j = 0; j < each; ++j) {
++                    Spark& spark = sparks_[next_++ % spark_count];
++                    const i32 speed = mul(60 + (chance() >> 3), 410 + mul(drive, 614)), angle = turn + j * 3600 / each + (chance() >> 2);
++                    spark.x = x;
++                    spark.y = y;
++                    spark.across = mul(speed, opxy::draw::sine(angle + 900));   // pixels a second, or Q10 pixels a millisecond
++                    spark.down = mul(speed, opxy::draw::sine(angle));
++                    spark.life = 320 + chance() / 4;
++                }
++            }
++        }
++        for (u32 i = 0; i < spark_count; ++i) {
++            Spark& spark = sparks_[i];
++            if (spark.life > 0) {
++                spark.life -= ms;
++                spark.x += spark.across * ms;
++                spark.y += spark.down * ms;
++                spark.across -= spark.across * ms / 300;
++                spark.down += ms / 10 - spark.down * ms / 300;
++                if (spark.x < 4 * px || spark.x > 476 * px || spark.y < 4 * px || spark.y > 218 * px) spark.life = 0;
++            }
++            if (spark.life > 0)
++                put(frame, sparks + i, (spark.x >> 11) * 2048, (spark.y >> 11) * 2048, spark.life > 300 ? 1536 : spark.life > 140 ? 1024 : 512);
++            else
++                put(frame, sparks + i, column(i & 3) + 50 * px, bar, 512);
++        }
++    }
++
++    // The white text itself wears a little on each hit: it shakes by up to a
++    // pixel and a half, and a burst line drops one letter for a moment.
++    template <class Frame> void wear_out(const Frame& frame, u32 page, i32 v) {
++        const i32 most = !page ? 0 : page == 1 ? v * 3 : v;
++        for (u32 i = 0; i < 9; ++i) {
++            worn_[i].x = mul(chance() - 512, most);
++            worn_[i].y = mul(chance() - 512, most);
++            u32 n = 0;
++            while (frame.texts[line_of(frame, i)].chars[n]) ++n;
++            const bool breaks = page == 1 && v > 350 && n > 2 && (i == burst_[0] || i == burst_[1] || i == burst_[2]);
++            dropped_[i] = breaks ? 1 + (static_cast<u32>(chance()) * (n - 1) >> 10) : 0;   // never the first
++        }
++    }
++    // The page sets its text afresh every frame, so the wear goes on every frame.
++    template <class Frame> void wear(Frame& frame) const {
++        u32 at[9];
++        for (u32 i = 0; i < 9; ++i) at[i] = line_of(frame, i);
++        for (u32 i = 0; i < 9; ++i) {
++            auto& line = frame.texts[at[i]];
++            line.x += worn_[i].x;
++            line.y += worn_[i].y;
++            for (u32 n = 0; dropped_[i] && line.chars[n]; ++n)
++                if (n == dropped_[i]) line.chars[n] = ' ';
++        }
++    }
++
++    Point worn_[9] = {};
++    u32 dropped_[9] = {};
++    struct Spark { i32 x, y, across, down, life; };
++    Spark sparks_[spark_count] = {};
++    u32 next_ = 0, burst_[3] = {};
++    struct Shape { Point at[points]; };
++    Shape shape_{};
++    u32 count_ = 0, seed_ = 1, random_ = 1, hit_seed_ = 1;
++    i32 drift_ = 0;
++    unsigned long long last_ = 0, heard_ = 0;
++    u32 page_ = 0;
++    bool flash_ = false;
++    Follower follow_{};
++};
++
++} }
 diff --git a/sdk/platform/opxy-1.2.1/ott_filter/tone.hpp b/sdk/platform/opxy-1.2.1/ott_filter/tone.hpp
 new file mode 100644
 index 00000000..7c2d50be
@@ -2959,11 +3509,13 @@ index 00000000..13280953
 +.size sdk_master_stock_frame, .-sdk_master_stock_frame
 diff --git a/sdk/platform/opxy-1.2.1/ott_insert.cpp b/sdk/platform/opxy-1.2.1/ott_insert.cpp
 new file mode 100644
-index 00000000..331e19a3
+index 00000000..22c5ca5e
 --- /dev/null
 +++ b/sdk/platform/opxy-1.2.1/ott_insert.cpp
-@@ -0,0 +1,397 @@
+@@ -0,0 +1,412 @@
 +#include "ott_filter/firmware_runtime.hpp"
++#include "ott_filter/screen_fx.hpp"
++#include "output_levels.hpp"
 +#include "ott_project.hpp"
 +#include "opxy/draw.hpp"
 +#include "retained_drawing.hpp"
@@ -3047,21 +3599,33 @@ index 00000000..331e19a3
 +    return true;
 +}
 +
-+using Display = opxy::draw::Frame<4, 4, 9, 23, 1>;
++namespace fx = ott::screen_fx;
++using Display = opxy::draw::Frame<fx::outlines, fx::points, fx::node_total, fx::text_total, 1>;
 +using Renderer = RetainedDrawing<Display>;
 +using Object = Renderer::Object;
 +Object object{};
 +Display display{};
++fx::Layer layer{};
 +bool constructed, bound;
 +const char* const ids[] = {
 +    "ott_notch1", "ott_notch2", "ott_notch3", "ott_notch4",
-+    "ott_marker1", "ott_marker2", "ott_marker3", "ott_marker4", "ott_popup",
++    "fx_filling", "fx_crackle", "fx_swell", "fx_swell_core", "fx_glow", "fx_pulse", "fx_slab", "fx_sag", "fx_sag_core", "fx_cover1", "fx_cover2",
++    "ott_marker1", "ott_marker2", "ott_marker3", "ott_marker4",
++    "fx_plate1", "fx_plate2", "fx_trail1", "fx_trail2", "fx_trail3", "fx_trail4",
++    "fx_crumb1", "fx_crumb2", "fx_crumb3", "fx_crumb4",
++    "fx_bracket1", "fx_bracket2", "fx_bracket3", "fx_bracket4", "fx_bracket5", "fx_bracket6",
++    "fx_edge1", "fx_edge2",
++    "fx_shadow1", "fx_shadow2", "fx_shadow3", "fx_shadow4", "fx_shadow5", "fx_shadow6", "fx_shadow7", "fx_shadow8",
++    "fx_spark1", "fx_spark2", "fx_spark3", "fx_spark4", "fx_spark5", "fx_spark6", "fx_spark7", "fx_spark8",
++    "fx_spark9", "fx_spark10", "fx_spark11", "fx_spark12", "fx_spark13", "fx_spark14", "fx_spark15", "fx_spark16",
++    "fx_spark17", "fx_spark18", "fx_spark19", "fx_spark20", "fx_spark21", "fx_spark22", "fx_spark23", "fx_spark24",
 +    "ott_title", "ott_status", "ott_help",
 +    "primary1", "primary2", "primary3", "primary4",
 +    "primary_dim1", "primary_dim2", "primary_dim3", "primary_dim4",
 +    "secondary1", "secondary2", "secondary3", "secondary4",
 +    "secondary_dim1", "secondary_dim2", "secondary_dim3", "secondary_dim4",
 +    "ott_match", "ott_match_help", "ott_state", "ott_state_help",
++    "ghost_title", "ghost1", "ghost2", "ghost3", "ghost4", "ghost5", "ghost6", "ghost7", "ghost8",
 +    "ott_marker1"
 +};
 +
@@ -3136,7 +3700,6 @@ index 00000000..331e19a3
 +    }
 +    if (flash) line(0, 14, 44, panel.mode, 2048);
 +    else line(0, 14, 30, panel.track_number ? title : fx_title);
-+    opxy::draw::place(display, 8, panel.options ? 0 : 500*1024, 0, 1024, 0, opxy::draw::keep);
 +    line(1, 14, 59, panel.track_number ? status : "");
 +    line(2, 14, 204, limit_hit ? "Four-track limit" :
 +        panel.help ? panel.help :
@@ -3156,24 +3719,23 @@ index 00000000..331e19a3
 +        // A control that does nothing here reads "-", its marker at rest.
 +        const i32 offset = panel.encoders[i].value < 0 ? 0 : ((panel.encoders[i].value >> 16) * 95) >> 15;
 +        const i32 y = panel.options ? 132 : alternate ? 171 : 112;
-+        opxy::draw::place(display, 4 + i, (x + 3 + offset) * 1024, y * 1024, 1024, 0, opxy::draw::keep);
++        opxy::draw::place(display, fx::markers + i, (x + 3 + offset) * 1024, y * 1024, 1024, 0, opxy::draw::keep);
 +        // The centre notch, just under the bar and still showing under a
 +        // centred marker. Where there is none its outline has no area.
 +        auto& notch = display.paths[i];
 +        const bool notched = panel.centred[i] && panel.encoders[i].value >= 0;
 +        notch.key = notched ? 1 : 2;
-+        notch.points[0] = notched ? opxy::draw::Point{-1024, 0} : opxy::draw::Point{0, 0};
-+        notch.points[1] = notched ? opxy::draw::Point{1024, 0} : opxy::draw::Point{0, 0};
-+        notch.points[2] = notched ? opxy::draw::Point{1024, 9 * 1024} : opxy::draw::Point{0, 0};
-+        notch.points[3] = notched ? opxy::draw::Point{-1024, 9 * 1024} : opxy::draw::Point{0, 0};
++        constexpr opxy::draw::Point corners[] = {{-1024, 0}, {1024, 0}, {1024, 9 * 1024}, {-1024, 9 * 1024}};
++        for (u32 j = 0; j < fx::points; ++j)
++            notch.points[j] = notched ? corners[j < 3 ? j : 3] : opxy::draw::Point{0, 0};
 +        opxy::draw::place(display, i, (x + 50) * 1024, (y + 2) * 1024, 1024, 0, opxy::draw::keep);
 +    }
-+    // Master FX's On/Bypass and Match, small in the front page's bottom corners.
-+    const bool corner = !panel.track_number && !panel.options;
-+    line(19, 365, 197, !corner ? "" : panel.match ? "Match Auto" : "Match Off", 880);
-+    line(20, 365, 213, corner ? "Shift+Click 1" : "", 880);
-+    line(21, 14, 197, !corner ? "" : !panel.enabled ? "Bypass" : panel.depth_zero ? "Dry" : "On", 880);
-+    line(22, 14, 213, corner ? "Shift+Click 4" : "", 880);
++    // Master FX's Match and On/Bypass, small in every page's bottom corners.
++    const bool corner = !panel.track_number;
++    line(19, 14, 197, !corner ? "" : panel.match ? "Match Auto" : "Match Off", 880);
++    line(20, 14, 213, corner ? "Shift+Click 1" : "", 880);
++    line(21, 365, 197, !corner ? "" : !panel.enabled ? "Bypass" : panel.depth_zero ? "Dry" : "On", 880);
++    line(22, 365, 213, corner ? "Shift+Click 4" : "", 880);
 +    // A list of choices in place of its encoder's slider, the marker beside
 +    // the chosen one.
 +    if (panel.list < 4) {
@@ -3185,9 +3747,12 @@ index 00000000..331e19a3
 +            const bool chosen = i == panel.list_at;
 +            line(11 + i, x + 12, y, chosen ? panel.list_names[i] : "");
 +            line(15 + i, x + 12, y, chosen ? "" : panel.list_names[i]);
-+            if (chosen) opxy::draw::place(display, 4 + panel.list, (x + 3) * 1024, (y - 5) * 1024, 1024, 0, opxy::draw::keep);
++            if (chosen) opxy::draw::place(display, fx::markers + panel.list, (x + 3) * 1024, (y - 5) * 1024, 1024, 0, opxy::draw::keep);
 +        }
 +    }
++    // The grey layer behind all of it, on Master FX's pages.
++    const auto levels = opxy::platform::output_levels();
++    layer.draw(display, panel, flash, now(), levels.output_left, levels.output_right);
 +    Renderer::apply(&object, display);
 +    sdk_ott_stock_draw(&object.base, 0);
 +    return true;

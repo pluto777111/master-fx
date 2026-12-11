@@ -1,6 +1,6 @@
 # Open questions
 
-Where things stand, from the latest device tests (5–7 December 2026).
+Where things stand, from the latest device tests (5–11 December 2026).
 
 ## OTT Send
 
@@ -12,9 +12,10 @@ Where things stand, from the latest device tests (5–7 December 2026).
 
 ## Master FX and Track OTT
 
-- **This packaging hasn't run on a device yet.** The same code runs on the author's OP–XY, built alongside other machines and with a timing probe in it, apart from the newest additions (level-matched mode switching and the bottom-corner labels), which are host-tested only. Here it's switched on by the `ott-insert` extension, with the probe removed. It builds from clean with OTT Send, and the SDK's full test suite gives the same results with and without the patch.
+- **This packaging hasn't run on a device yet.** The same code runs on the author's OP–XY, built alongside other machines and with a timing probe in it. Here it's switched on by the `ott-insert` extension, with the probe removed. It builds from clean with OTT Send, and the SDK's full test suite gives the same results with and without the patch.
 - **CPU of the current version isn't measured.** The earlier Press was about 4–5% of the audio budget on the device. Wide, Clean, Calm and Tape each add to that and cost nothing at zero.
 - **With the send.** In earlier tests on a heavy project, the Press and OTT Send together added dropouts (about 29 in 30 s, against 11 with the send off and 5 with both off). Most of the load was the project plus the send.
 - **Mix EQ.** While the Press is on, the MIX page's EQ knobs drive the Press's band gains instead of the stock EQ. It's within about 1 dB at normal settings, but with the EQ off-centre there may be a small change in tone as the first Press knob leaves zero. Below 3/8 the stock EQ blends back in, so kills still kill.
 - **Output level.** The final cap is meant to peak near −1.5 dBFS, but that hasn't been checked on hardware.
-- **Switching modes** goes dry for about 0.2 s while the new mode's level is measured. In a host simulation the modes then landed within about 3 dB. With Match Off they keep their own, very different, levels.
+- **Switching modes** goes dry for about 0.2 s while the new mode's level is measured. The match follows perceived loudness: total energy is mostly bass, which OTT turns down while lifting the highs, so matching that left the OTT modes much too loud. On a host test signal, OTT and OTT Drum now land within about 0.6 dB of the dry mix with Match on, by an A-weighted measure, the Press 1.5–2 dB above it and OTT Pad 2–4 dB above it. With Match Off they're set once at each switch. This hasn't been confirmed by ear yet.
+- **Screen motion.** It redraws about 25 times a second while music plays, with up to 24 sparks at once. The timing looked right on the device before the sparks were added; how smoothly the sparks run hasn't been reported yet. The OTT modes' Low and High have no visual.
