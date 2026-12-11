@@ -1,32 +1,14 @@
-# OTT for OP–XY
+# Master FX for OP–XY
 
-Three-band upward and downward compression ("OTT"-style) for the OP–XY, in two forms:
+A compressor and effects chain for the whole mix on the OP–XY, plus OTT for single tracks and sends:
 
-- **OTT Send:** a send effect (FX I or FX II) for parallel processing.
-- **Master FX and Track OTT:** an insert on the Mix and on up to four instrument tracks. On the Mix it's **Master FX**: the **Press**, a compressor built for whole mixes, plus stereo widening, tone controls and three OTT modes.
+- **Master FX:** on the Mix. The **Press**, a compressor built for whole mixes, plus stereo widening, tone controls and three OTT modes.
+- **Track OTT:** three-band upward and downward compression ("OTT"-style) on up to four instrument tracks.
+- **OTT Send:** the same as a send effect (FX I or FX II), for parallel processing.
 
 Built on **Open-XY 0.0.8** for OP–XY OS 1.2.1 and used on the author's own OP–XY. This exact packaging hasn't been tried on hardware yet; see [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 It's an unofficial community project, not made or supported by teenage engineering or Xfer Records. Custom firmware is at your own risk; keep a copy of your stock `os.ldr`.
-
-## OTT Send
-
-Put it on FX I or FX II and turn up a track's send to OTT it.
-
-- **Send knob = OTT amount.** With the defaults (Dry 0%, Match Loud, Wet 50%), a track's clean level falls as its send rises and the OTT return replaces it: 0 is all clean, half is half and half, full is all OTT. Set Wet once per project so full send is as loud as no send.
-- **Classic parallel compression:** set Dry to 100%. The clean track stays at full level and the OTT adds on top.
-- **Phase-coherent band split:** the bands sum back to the input in phase, so blending clean and OTT doesn't hollow out the sound.
-- **Match Loud:** loud material leaves at its own level and tone, and only quieter material is lifted, so turning Depth, Upward or Downward barely changes the loudness.
-
-| Page | Encoder 1 | Encoder 2 | Encoder 3 | Encoder 4 |
-|---|---|---|---|---|
-| 1 | Depth | Time | Wet | Dry |
-| 2 | Upward | Downward | Low | High |
-| Shift | Character (Mix, Drum, Pad) | Focus (Stereo, Mid, Side, Mono) | Match (Loud, Off) | Drive (0 to +18 dB) |
-
-Press any encoder to switch pages. Upward and Downward run 0–200% (50% is the plugin's 100%); Low and High trim those bands ±12 dB.
-
-More detail, including how the parallel mix works: [ottsend/README.md](ottsend/README.md). A hardware test checklist: [ottsend/QA.md](ottsend/QA.md).
 
 ## Master FX
 
@@ -87,6 +69,25 @@ The Press measures each band against its own recent level instead of fixed thres
 - **OTT:** Time / Level Match, Low / Character (Drum, Pad, Mix), High / Focus (Stereo, Mid, Side, Mono), Depth.
 - **Options:** Crossover, Low Protect, Upward, Downward.
 
+## OTT Send
+
+Put it on FX I or FX II and turn up a track's send to OTT it.
+
+- **Send knob = OTT amount.** With the defaults (Dry 0%, Match Loud, Wet 50%), a track's clean level falls as its send rises and the OTT return replaces it: 0 is all clean, half is half and half, full is all OTT. Set Wet once per project so full send is as loud as no send.
+- **Classic parallel compression:** set Dry to 100%. The clean track stays at full level and the OTT adds on top.
+- **Phase-coherent band split:** the bands sum back to the input in phase, so blending clean and OTT doesn't hollow out the sound.
+- **Match Loud:** loud material leaves at its own level and tone, and only quieter material is lifted, so turning Depth, Upward or Downward barely changes the loudness.
+
+| Page | Encoder 1 | Encoder 2 | Encoder 3 | Encoder 4 |
+|---|---|---|---|---|
+| 1 | Depth | Time | Wet | Dry |
+| 2 | Upward | Downward | Low | High |
+| Shift | Character (Mix, Drum, Pad) | Focus (Stereo, Mid, Side, Mono) | Match (Loud, Off) | Drive (0 to +18 dB) |
+
+Press any encoder to switch pages. Upward and Downward run 0–200% (50% is the plugin's 100%); Low and High trim those bands ±12 dB.
+
+More detail, including how the parallel mix works: [ottsend/README.md](ottsend/README.md). A hardware test checklist: [ottsend/QA.md](ottsend/QA.md).
+
 ## Install
 
 You need the Open-XY SDK set up as its [build guide](https://github.com/etcetc000/open-xy/blob/staging/docs/build.md) describes, including your own stock OP–XY 1.2.1 `os.ldr`. The patches are against Open-XY commit `1059d7ae`.
@@ -96,17 +97,17 @@ You need the Open-XY SDK set up as its [build guide](https://github.com/etcetc00
    ```bash
    cd open-xy
    git checkout 1059d7ae
-   git apply /path/to/ott-opxy/patches/q31-multiply-rounded.patch
-   git apply /path/to/ott-opxy/patches/ott-insert.patch
+   git apply /path/to/master-fx/patches/q31-multiply-rounded.patch
+   git apply /path/to/master-fx/patches/ott-insert.patch
    ```
 
 2. Run OTT Send's tests:
 
    ```bash
-   python sdk.py test --machine /path/to/ott-opxy/ottsend
+   python sdk.py test --machine /path/to/master-fx/ottsend
    ```
 
-3. In your build collection, add `{"path": "/path/to/ott-opxy/ottsend"}` under `"machines"` for OTT Send, and `{"path": "/path/to/ott-opxy/ott-insert"}` under `"extensions"` for Master FX and Track OTT. Then build and push as the build guide describes.
+3. In your build collection, add `{"path": "/path/to/master-fx/ottsend"}` under `"machines"` for OTT Send, and `{"path": "/path/to/master-fx/ott-insert"}` under `"extensions"` for Master FX and Track OTT. Then build and push as the build guide describes.
 
 Master FX and Track OTT can't share a build with Sample Studio, a master processor extension, a pre-filter track stage, or a machine that reads the device identity: they use the same stock hooks. The build tells you if they clash.
 
