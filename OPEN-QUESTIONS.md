@@ -10,10 +10,11 @@ Where things stand, from the latest device tests (5–7 December 2026).
 - **CPU.** The host estimate is about 21,000–35,000 Blackfin instructions a block at the heaviest setting (stereo Drum or Pad), against a 30,000 aim. It hasn't been profiled on the device on its own. Running it alongside the Mix OTT insert gives occasional audio dropouts (about 8–11 in 20–30 s on a busy project).
 - **Fixed settings.** Crossover and Low Protect have no control slots left and stay at their defaults.
 
-## Mix and Track OTT
+## Master FX and Track OTT
 
-- **This packaging hasn't run on a device yet.** The OTT code is what runs on the author's OP–XY, where it was built alongside another machine and had a timing probe in it. Here it's switched on by the `ott-insert` extension instead, with the probe removed. Its project-saving hooks also moved to the SDK's standard stand-ins for absent services. It builds (with OTT Send alone, with everything on, and alongside aut0tun3), and the SDK's full test suite gives the same results with and without the patch, but this exact build hasn't been played on hardware yet.
-- **CPU.** On a heavy project the Mix Press and OTT Send together add dropouts (about 29 in 30 s, against 11 with the send off and 5 with both off). Most of the remaining load is the project plus the send.
-- **Clipping comes from the send.** All output clipping in those tests came from OTT Send's return, which joins the mix after the Press's limiter.
-- **Mix EQ.** While the Press is on, the MIX page's EQ knobs drive the Press's band gains instead of the stock EQ. Within about 1 dB at normal settings; deep cuts and kills behave differently (a high kill becomes a gentle roll-off), so below 3/8 the stock EQ blends back in.
-- **No host tests for the insert yet.** Its DSP was checked with replays of recorded mixes during development, but those tests aren't in this repository.
+- **This packaging hasn't run on a device yet.** The same code runs on the author's OP–XY, built alongside other machines and with a timing probe in it, apart from the newest additions (level-matched mode switching and the bottom-corner labels), which are host-tested only. Here it's switched on by the `ott-insert` extension, with the probe removed. It builds from clean with OTT Send, and the SDK's full test suite gives the same results with and without the patch.
+- **CPU of the current version isn't measured.** The earlier Press was about 4–5% of the audio budget on the device. Wide, Clean, Calm and Tape each add to that and cost nothing at zero.
+- **With the send.** In earlier tests on a heavy project, the Press and OTT Send together added dropouts (about 29 in 30 s, against 11 with the send off and 5 with both off). Most of the load was the project plus the send.
+- **Mix EQ.** While the Press is on, the MIX page's EQ knobs drive the Press's band gains instead of the stock EQ. It's within about 1 dB at normal settings, but with the EQ off-centre there may be a small change in tone as the first Press knob leaves zero. Below 3/8 the stock EQ blends back in, so kills still kill.
+- **Output level.** The final cap is meant to peak near −1.5 dBFS, but that hasn't been checked on hardware.
+- **Switching modes** goes dry for about 0.2 s while the new mode's level is measured. In a host simulation the modes then landed within about 3 dB. With Match Off they keep their own, very different, levels.

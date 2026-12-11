@@ -3,9 +3,9 @@
 Three-band upward and downward compression ("OTT"-style) for the OP–XY, in two forms:
 
 - **OTT Send:** a send effect (FX I or FX II) for parallel processing.
-- **Mix and Track OTT:** an insert on the Mix and on up to four instrument tracks. On the Mix it defaults to the **Press**, a mix-bus version built for whole mixes.
+- **Master FX and Track OTT:** an insert on the Mix and on up to four instrument tracks. On the Mix it's **Master FX**: the **Press**, a compressor built for whole mixes, plus stereo widening, tone controls and three OTT modes.
 
-Confirmed working with **Open-XY 0.0.8** on OP–XY OS 1.2.1.
+Built on **Open-XY 0.0.8** for OP–XY OS 1.2.1 and used on the author's own OP–XY. This exact packaging hasn't been tried on hardware yet; see [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 It's an unofficial community project, not made or supported by teenage engineering or Xfer Records. Custom firmware is at your own risk; keep a copy of your stock `os.ldr`.
 
@@ -28,47 +28,66 @@ Press any encoder to switch pages. Upward and Downward run 0–200% (50% is the 
 
 More detail, including how the parallel mix works: [ottsend/README.md](ottsend/README.md). A hardware test checklist: [ottsend/QA.md](ottsend/QA.md).
 
-## Mix and Track OTT
+## Master FX
 
-### Where it is
+On the MIX page's EQ, press **M2** for Master FX. Press M2 again for page 2, then Side, then out (the OTT modes have an extra Options page before Side). Settings are saved with the project.
 
-- **Instrument track:** press **M2** for the Envelope page, then M2 again for **OTT**, again for **Options**, and again to go back. Up to four tracks at once.
-- **Mix:** on the MIX page's EQ, press **M2** for OTT, then M2 again for Options (and Side, on the Press).
-- **Encoder 4 click:** OTT on/off. Clicking encoders 1–3 swaps them to their second control (shown on screen). Settings are saved with the project.
+**Page 1** (click encoders 1–4 to switch between the two rows):
 
-### Character: three modes
+| | Encoder 1 | Encoder 2 | Encoder 3 | Encoder 4 |
+|---|---|---|---|---|
+| Top | Squash | Speed | Sizzle | Loudness |
+| Bottom (click) | Wide | Pump | Low Protect | Calm |
 
-| Character | On a track | On the Mix |
-|---|---|---|
-| **Drum** | OTT with the fastest gain changes (every 4 samples), for transients | Classic OTT |
-| **Pad** | Smoother gain changes (every 8 samples) | Classic OTT |
-| **Mix** | Lighter: smoother gain changes and three-quarter depth, cheapest on CPU | **The Press** (the default) |
+- **Shift + click encoder 4:** on / bypass.
+- **Shift + click encoder 1:** Match (Auto / Off). Match Auto keeps the output as loud as the mix going in, so you hear the effect and not just the volume.
 
-**OTT controls:** Time / Level Match, Low / Character, High / Focus (Stereo, Mid, Side, Mono), Depth. **Options:** Crossover, Low Protect, Upward, Downward. On the Mix, encoder 1's second control is **Trim**.
+**Page 2:** Mode, Output (−12 to +12 dB), Clean, Tape. **Hold Shift and turn encoder 1** to change the mode; it's locked otherwise. With Match Auto, modes are level-matched as you switch.
 
-### The Press (Mix, Character Mix)
+**Side:** Focus (Stereo, Mid, Side, Mono). On the Press, with Focus on Mid or Side, also Side Level (or Side Gain), Tone and Bass Cut.
 
-A three-band compressor for a whole mix, aiming for OTT's character (sizzly highs, crisp compression, quiet details brought up) at mastering-chain loudness, without the crackle.
+### The Press (the default mode)
 
-- **Squash** (Depth): holds each band toward its loud-passage level and presses what jumps above it.
-- **Sizzle** (Upward): lifts what sits just under each band's peaks, most in the highs, OTT's "sizzle".
-- **Speed** (Time): attack 12 to 0.5 ms, release 250 to 25 ms.
-- **Low and High**: band trims. The MIX page's EQ knobs also feed the Press's bands while it's on.
-- **Options:** **Pump** (ducks mids and highs as the kick rises), **Low Protect** (keeps the bass's dynamics; 50% by default), **Sizzle**, **Loudness** (drives into a soft clipper that follows the mix's own peak level; off by default).
-- **Side page:** Width, Tone (tilt around 2.5 kHz), Bass Cut (sides under 110 Hz) and Focus.
+A three-band compressor for a whole mix, aiming for OTT's character (sizzly highs, crisp compression, quiet details brought up) without the crackle.
+
+With every sound knob at zero, Focus on Stereo and Output centred, it's an exact bypass, and each knob fades in from nothing:
+
+- **Squash:** holds each band toward its loud-passage level and presses what jumps above it.
+- **Speed:** attack 12 to 0.5 ms, release 250 to 25 ms.
+- **Sizzle:** lifts what sits just under each band's peaks, most in the highs.
+- **Loudness:** up to +9 dB of drive into a soft clipper that follows the mix's own peak level. The bass stays clean until it's really pushed, and distorts towards the top.
+- **Wide:** lifts the sides above about 700 Hz and trims their bass. The mono sum of its output is unchanged.
+- **Pump:** ducks the mids and highs as the kick rises.
+- **Low Protect:** keeps the bass's dynamics (50% by default).
+- **Calm:** pulls back the 5 kHz area only when it sticks out.
+- **Clean:** cuts mud around 200 Hz.
+- **Tape:** lifted lows, rounded highs and light saturation.
+
+While the Press is on, the MIX page's EQ knobs feed its bands.
+
+### The OTT modes
+
+**OTT** (lighter, cheapest on CPU), **OTT Drum** (fastest gain changes, for transients) and **OTT Pad** (smoother). Page 1 becomes Depth / Wide, Time, Low, High / Calm, and Options has Crossover, Low Protect, Upward and Downward.
 
 **Why the Press is the default on the Mix.** Plain OTT was first put on the Mix unchanged and had two problems:
 
 - **It barely compressed.** The OP–XY's mix bus runs about 65–75 dB below full scale, under OTT's fixed thresholds, so it acted as a constant "smile" EQ plus gain.
 - **It crackled.** It still cost about 12% of the audio budget, which pushed busy projects into dropouts.
 
-The Press measures each band against its own recent level instead of fixed thresholds, so it compresses whatever level the mix is at. Its 110 Hz / 2.5 kHz band split is phase-safe, and it costs about a quarter as much CPU. Drum and Pad on the Mix keep the classic OTT for comparison.
+The Press measures each band against its own recent level instead of fixed thresholds, so it compresses whatever level the mix is at. Its 110 Hz / 2.5 kHz band split is phase-safe, and the original Press cost about a quarter as much CPU (the current one hasn't been measured). The OTT modes keep the classic sound for comparison.
+
+## Track OTT
+
+- On an instrument track, press **M2** for the Envelope page, then M2 again for **OTT**, again for **Options**, and again to go back. Up to four tracks at once.
+- **Encoder 4 click:** on/off. Clicking encoders 1–3 swaps them to their second control.
+- **OTT:** Time / Level Match, Low / Character (Drum, Pad, Mix), High / Focus (Stereo, Mid, Side, Mono), Depth.
+- **Options:** Crossover, Low Protect, Upward, Downward.
 
 ## Install
 
 You need the Open-XY SDK set up as its [build guide](https://github.com/etcetc000/open-xy/blob/staging/docs/build.md) describes, including your own stock OP–XY 1.2.1 `os.ldr`. The patches are against Open-XY commit `1059d7ae`.
 
-1. Apply the patches. The first is all OTT Send needs; the second adds Mix and Track OTT:
+1. Apply the patches. The first is all OTT Send needs; the second adds Master FX and Track OTT:
 
    ```bash
    cd open-xy
@@ -83,9 +102,9 @@ You need the Open-XY SDK set up as its [build guide](https://github.com/etcetc00
    python sdk.py test --machine /path/to/ott-opxy/ottsend
    ```
 
-3. In your build collection, add `{"path": "/path/to/ott-opxy/ottsend"}` under `"machines"` for OTT Send, and `{"path": "/path/to/ott-opxy/ott-insert"}` under `"extensions"` for Mix and Track OTT. Then build and push as the build guide describes.
+3. In your build collection, add `{"path": "/path/to/ott-opxy/ottsend"}` under `"machines"` for OTT Send, and `{"path": "/path/to/ott-opxy/ott-insert"}` under `"extensions"` for Master FX and Track OTT. Then build and push as the build guide describes.
 
-Mix and Track OTT can't share a build with Sample Studio, a master processor extension, a pre-filter track stage, or a machine that reads the device identity: they use the same stock hooks. The build tells you if they clash.
+Master FX and Track OTT can't share a build with Sample Studio, a master processor extension, a pre-filter track stage, or a machine that reads the device identity: they use the same stock hooks. The build tells you if they clash.
 
 ## Credits and licence
 

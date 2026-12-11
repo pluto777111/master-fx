@@ -1,7 +1,7 @@
 {
   "id": "ott_insert",
-  "name": "Mix and Track OTT",
-  "description": "OTT on the Mix and up to four instrument tracks (needs patches/ott-insert.patch).",
+  "name": "Master FX and Track OTT",
+  "description": "Master FX on the Mix and OTT on up to four instrument tracks (needs patches/ott-insert.patch).",
   "claims": [],
   "actions": [],
   "capabilities": ["ott_insert"]

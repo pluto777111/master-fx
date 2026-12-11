@@ -1,3 +1,13 @@
-# Mix and Track OTT (switch)
+# Master FX and Track OTT (switch)
 
-A settings extension with no code of its own: adding this folder to a build collection turns on the OTT insert that `patches/ott-insert.patch` adds to the SDK. Without the patch, the SDK rejects its `ott_insert` capability. See the repository's README for the controls.
+A settings extension with no code of its own: adding this folder to a build collection turns on the insert that `patches/ott-insert.patch` adds to the SDK. Without the patch, the SDK rejects its `ott_insert` capability. See the repository's README for the controls.
+
+## Tests
+
+With the patches applied, from the SDK's root:
+
+```bash
+clang++ -std=c++20 -O1 -Isdk/include -Isdk/platform/opxy-1.2.1 /path/to/ott-opxy/ott-insert/tests/insert.cpp -o insert && ./insert
+```
+
+It checks the controls, saving, Match and output cap, and ends with `ALL OK`.
