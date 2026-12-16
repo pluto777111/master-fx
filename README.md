@@ -10,6 +10,12 @@ Built on **Open-XY 0.0.8** for OP–XY OS 1.2.1 and used on the author's own OP�
 
 It's an unofficial community project, not made or supported by teenage engineering or Xfer Records. Custom firmware is at your own risk; keep a copy of your stock `os.ldr`.
 
+## Integrated build update · December 15, 2026
+
+The current integrated build includes **Master Press**, with Squash, Speed, Sizzle, Loudness, Wide, Pump, Low Protect and Calm, plus the Master OTT, OTT Drum and OTT Pad modes. Master processing runs on the Mix bus. Instrument-track inserts have their own selection and bypass, and the two stages coexist in the integrated build.
+
+The installation steps below describe the published source in this repository. Packaging the current Master Press as an independent update and verifying that build are pending. [Track Inserts](https://github.com/pluto777111/shaper-ott-opxy)
+
 ## Master FX
 
 On the MIX page's EQ, press **M2** for Master FX. Press M2 again for page 2, then Side, then out (the OTT modes have an extra Options page before Side). Settings are saved with the project.
