@@ -1,0 +1,10 @@
+{
+  "id": "master_press",
+  "name": "Master Press",
+  "description": "Master Press from the December 15 integrated build.",
+  "claims": [],
+  "actions": [],
+  "capabilities": [
+    "ott_press"
+  ]
+}

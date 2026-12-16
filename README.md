@@ -1,6 +1,6 @@
 # Master FX for OP–XY
 
-A compressor and effects chain for the whole mix on the OP–XY, plus OTT for single tracks and sends:
+Master Press and the Master OTT modes process the whole mix on the OP–XY. This repository also contains the earlier Track OTT and OTT Send packages.
 
 - **Master FX:** on the Mix. The **Press**, a compressor built for whole mixes, plus stereo widening, tone controls and three OTT modes.
 - **Track OTT:** three-band upward and downward compression ("OTT"-style) on up to four instrument tracks.
@@ -10,11 +10,36 @@ Built on **Open-XY 0.0.8** for OP–XY OS 1.2.1 and used on the author's own OP�
 
 It's an unofficial community project, not made or supported by teenage engineering or Xfer Records. Custom firmware is at your own risk; keep a copy of your stock `os.ldr`.
 
-## Integrated build update · December 15, 2026
+## Build the standalone package
 
-The current integrated build includes **Master Press**, with Squash, Speed, Sizzle, Loudness, Wide, Pump, Low Protect and Calm, plus the Master OTT, OTT Drum and OTT Pad modes. Master processing runs on the Mix bus. Instrument-track inserts have their own selection and bypass, and the two stages coexist in the integrated build.
+You need Git, Python 3.11 or newer, and your own stock OP–XY OS **1.2.1** `os.ldr`. Clone this package and the pinned Open-XY **0.0.8** SDK into sibling directories. Store your stock image and build output outside the checkouts.
 
-The installation steps below describe the published source in this repository. Packaging the current Master Press as an independent update and verifying that build are pending. [Track Inserts](https://github.com/pluto777111/shaper-ott-opxy)
+```sh
+git clone https://github.com/pluto777111/master-fx.git
+git clone https://github.com/etcetc000/open-xy.git
+cd open-xy
+git switch --detach 234a769bc985f2af1344799e4b6874141d20b373
+git apply ../master-fx/standalone/open-xy-0.0.8-press-and-inserts.patch
+python3 sdk.py toolchain fetch
+```
+
+On Apple silicon, extract `lib/gcc/bfin-elf/8.0.0/libgcc.a` from the pinned Windows toolchain archive and copy that one file to the same relative path under `open-xy/local/toolchain/`. The patch verifies the archive member against Open-XY's Windows profile before using it for Blackfin arithmetic. The Windows toolchain already has this file. [Pinned Open-XY Windows toolchain archive](https://github.com/etcetc000/open-xy/releases/download/toolchain-1/open-xy-toolchain-windows-x86_64.zip)
+
+```sh
+python3 sdk.py build --extension ../master-fx/master_press --stock-os /path/to/stock/os.ldr --profiling off --out /path/to/new-build
+```
+
+Use the Open-XY guide to install the entire generated `candidate/` folder and keep a copy of the stock image for recovery. The native build reproduced the firmware byte for byte from a fresh source compilation on Apple silicon. Device testing of this standalone package and Windows validation are pending. [Open-XY build and installation guide](https://github.com/etcetc000/open-xy/blob/234a769bc985f2af1344799e4b6874141d20b373/docs/build.md)
+
+### Build Press and Track Inserts together
+
+Clone [`shaper-ott-opxy`](https://github.com/pluto777111/shaper-ott-opxy) beside the other checkouts. Both repositories carry the same SDK patch. Apply it once in a fresh Open-XY checkout and select both extensions in the build command.
+
+```sh
+python3 sdk.py build --extension ../master-fx/master_press --extension ../shaper-ott-opxy/track_inserts --stock-os /path/to/stock/os.ldr --profiling off --out /path/to/new-combined-build
+```
+
+Press and Track Inserts passed native rebuild verification separately and together. Each registers its own audio and control hooks. The SDK reports conflicts when selected extensions require the same stock hook.
 
 ## Master FX
 
@@ -94,7 +119,7 @@ Press any encoder to switch pages. Upward and Downward run 0–200% (50% is the 
 
 More detail, including how the parallel mix works: [ottsend/README.md](ottsend/README.md). A hardware test checklist: [ottsend/QA.md](ottsend/QA.md).
 
-## Install
+## Install the earlier Master FX, Track OTT and OTT Send packages
 
 You need the Open-XY SDK set up as its [build guide](https://github.com/etcetc000/open-xy/blob/staging/docs/build.md) describes, including your own stock OP–XY 1.2.1 `os.ldr`. The patches are against Open-XY commit `1059d7ae`.
 
@@ -124,3 +149,5 @@ Known issues and what's still being worked on: [OPEN-QUESTIONS.md](OPEN-QUESTION
 The compressor is a fixed-point port of David Braun's MIT-licensed `co.xfer_ott` model in the Faust Libraries (revision `ecf019c7`). OTT is a plugin by Xfer Records; this project isn't affiliated with them.
 
 MIT. See [ottsend/LICENSE](ottsend/LICENSE).
+
+The SDK patch includes Open-XY code under the [Open-XY MIT license](LICENSE-OPEN-XY).
